@@ -9,25 +9,61 @@ allow-lan: false
 mode: global
 log-level: warning
 proxies:
-- name: 北京-HTTP-123.115.235.98-8888
+- name: 北京-HTTP-111.192.48.59-8888
   type: http
-  server: 123.115.235.98
+  server: 111.192.48.59
   port: 8888
 - name: 北京-HTTP-101.251.204.174-8080
   type: http
   server: 101.251.204.174
   port: 8080
+- name: 北京-HTTP-111.192.58.111-8888
+  type: http
+  server: 111.192.58.111
+  port: 8888
 - name: 上海-HTTP-106.14.104.209-8080
   type: http
   server: 106.14.104.209
   port: 8080
-- name: 北京-HTTP-114.249.212.245-8888
+- name: 北京-HTTP-114.246.196.98-8888
   type: http
-  server: 114.249.212.245
+  server: 114.246.196.98
   port: 8888
-- name: 北京-HTTP-114.244.208.65-8888
+- name: 北京-HTTP-114.246.200.128-8888
   type: http
-  server: 114.244.208.65
+  server: 114.246.200.128
+  port: 8888
+- name: 北京-HTTP-114.246.205.35-8888
+  type: http
+  server: 114.246.205.35
+  port: 8888
+- name: 北京-HTTP-114.249.208.142-8888
+  type: http
+  server: 114.249.208.142
+  port: 8888
+- name: 北京-HTTP-114.249.221.241-8888
+  type: http
+  server: 114.249.221.241
+  port: 8888
+- name: 北京-HTTP-114.249.230.222-8888
+  type: http
+  server: 114.249.230.222
+  port: 8888
+- name: 北京-HTTP-123.113.149.18-8888
+  type: http
+  server: 123.113.149.18
+  port: 8888
+- name: 北京-HTTP-123.119.193.169-8888
+  type: http
+  server: 123.119.193.169
+  port: 8888
+- name: 北京-HTTP-123.121.101.85-8888
+  type: http
+  server: 123.121.101.85
+  port: 8888
+- name: 北京-HTTP-124.64.11.102-8888
+  type: http
+  server: 124.64.11.102
   port: 8888
 - name: 北京-HTTP-114.252.202.38-8888
   type: http
@@ -37,30 +73,24 @@ proxies:
   type: http
   server: 114.55.168.172
   port: 8080
-- name: 无锡-HTTP-116.147.56.246-7890
-  type: http
-  server: 116.147.56.246
-  port: 7890
-- name: 重庆-113.249.111.67-1080
+- name: Yuzhong-113.249.111.67-1080
   type: socks5
   server: 113.249.111.67
   port: 1080
   udp: false
+- name: 北京-HTTP-123.115.226.82-8888
+  type: http
+  server: 123.115.226.82
+  port: 8888
 - name: 北京-39.106.165.196-1080
   type: socks5
   server: 39.106.165.196
   port: 1080
   udp: false
-- name: 无锡-116.147.56.246-7890
-  type: socks5
-  server: 116.147.56.246
-  port: 7890
-  udp: false
-- name: 成都-121.41.24.30-20202
-  type: socks5
-  server: 121.41.24.30
-  port: 20202
-  udp: false
+- name: 北京-HTTP-123.57.213.24-3539
+  type: http
+  server: 123.57.213.24
+  port: 3539
 - name: 北京-HTTP-39.106.165.196-8080
   type: http
   server: 39.106.165.196
@@ -69,33 +99,31 @@ proxies:
   type: http
   server: 47.103.30.64
   port: 8080
-- name: 深圳-HTTP-47.107.107.24-80
-  type: http
-  server: 47.107.107.24
-  port: 80
-- name: 南京-HTTP-61.155.3.26-3128
-  type: http
-  server: 61.155.3.26
-  port: 3128
 proxy-groups:
 - name: 国内节点-手动选择
   type: select
   proxies:
-  - 北京-HTTP-123.115.235.98-8888
+  - 北京-HTTP-111.192.48.59-8888
   - 北京-HTTP-101.251.204.174-8080
+  - 北京-HTTP-111.192.58.111-8888
   - 上海-HTTP-106.14.104.209-8080
-  - 北京-HTTP-114.249.212.245-8888
-  - 北京-HTTP-114.244.208.65-8888
+  - 北京-HTTP-114.246.196.98-8888
+  - 北京-HTTP-114.246.200.128-8888
+  - 北京-HTTP-114.246.205.35-8888
+  - 北京-HTTP-114.249.208.142-8888
+  - 北京-HTTP-114.249.221.241-8888
+  - 北京-HTTP-114.249.230.222-8888
+  - 北京-HTTP-123.113.149.18-8888
+  - 北京-HTTP-123.119.193.169-8888
+  - 北京-HTTP-123.121.101.85-8888
+  - 北京-HTTP-124.64.11.102-8888
   - 北京-HTTP-114.252.202.38-8888
   - 杭州-HTTP-114.55.168.172-8080
-  - 无锡-HTTP-116.147.56.246-7890
-  - 重庆-113.249.111.67-1080
+  - Yuzhong-113.249.111.67-1080
+  - 北京-HTTP-123.115.226.82-8888
   - 北京-39.106.165.196-1080
-  - 无锡-116.147.56.246-7890
-  - 成都-121.41.24.30-20202
+  - 北京-HTTP-123.57.213.24-3539
   - 北京-HTTP-39.106.165.196-8080
   - 上海-HTTP-47.103.30.64-8080
-  - 深圳-HTTP-47.107.107.24-80
-  - 南京-HTTP-61.155.3.26-3128
 rules:
 - MATCH,国内节点-手动选择
