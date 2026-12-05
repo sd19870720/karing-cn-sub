@@ -1,46 +1,47 @@
 {
-  "checked_at": "2026-12-04T23:54:24.331357+00:00",
+  "checked_at": "2026-12-05T07:40:53.427240+00:00",
   "state": "ok",
   "environment": "GitHub Actions runner",
   "candidates": 600,
-  "passed": 38,
+  "passed": 16,
   "failures": {
-    "timeout": 404,
-    "connection_failed": 131,
-    "exit_unverified": 11,
-    "curl_56": 5,
-    "socks_failed": 8,
-    "non_cn_exit": 1,
-    "tls_failed": 2
+    "timeout": 422,
+    "curl_43": 1,
+    "connection_failed": 141,
+    "exit_unverified": 5,
+    "curl_56": 8,
+    "socks_failed": 6,
+    "tls_failed": 1
   },
   "iphone_and_douyin": "not_verified",
   "exit_check_services": [
-    "https://ipwho.is/"
+    "https://myip.ipip.net/"
   ],
-  "candidates_available": 707,
+  "candidates_available": 700,
   "candidate_protocols": {
-    "http": 299,
-    "socks5": 301
+    "http": 291,
+    "socks5": 309
   },
-  "unique_exits": 37,
+  "unique_exits": 14,
   "protocols": {
-    "http": 35,
-    "socks5": 3
+    "http": 12,
+    "socks5": 4
   },
   "areas": {
-    "北京": 31,
+    "北京": 7,
     "上海": 2,
-    "Yuzhong": 1,
-    "Hohhot": 1,
-    "广州": 1,
+    "杭州": 1,
+    "无锡": 2,
+    "重庆": 1,
+    "成都": 1,
     "深圳": 1,
     "南京": 1
   },
   "serving_previous": false,
   "last_success": {
-    "checked_at": "2026-12-04T23:54:24.331357+00:00",
-    "expires_at": "2026-12-05T01:54:24.331357+00:00",
-    "nodes": 38
+    "checked_at": "2026-12-05T07:40:53.427240+00:00",
+    "expires_at": "2026-12-05T09:40:53.427240+00:00",
+    "nodes": 16
   },
   "subscription_available": true
 }
