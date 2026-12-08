@@ -9,29 +9,37 @@ allow-lan: false
 mode: global
 log-level: warning
 proxies:
-- name: 北京-HTTP-101.251.204.174-8080
+- name: 北京-HTTP-111.192.53.180-8888
   type: http
-  server: 101.251.204.174
-  port: 8080
-- name: 北京-HTTP-111.201.120.53-8888
-  type: http
-  server: 111.201.120.53
+  server: 111.192.53.180
   port: 8888
 - name: 北京-HTTP-111.201.124.153-8888
   type: http
   server: 111.201.124.153
   port: 8888
-- name: 北京-HTTP-114.249.220.9-8888
+- name: 北京-HTTP-101.251.204.174-8080
   type: http
-  server: 114.249.220.9
+  server: 101.251.204.174
+  port: 8080
+- name: 北京-HTTP-111.201.97.187-8888
+  type: http
+  server: 111.201.97.187
   port: 8888
-- name: 北京-HTTP-114.249.230.222-8888
+- name: 上海-HTTP-106.14.104.209-8080
   type: http
-  server: 114.249.230.222
+  server: 106.14.104.209
+  port: 8080
+- name: 北京-HTTP-114.249.226.144-8888
+  type: http
+  server: 114.249.226.144
   port: 8888
-- name: 北京-HTTP-123.113.149.18-8888
+- name: 北京-HTTP-123.112.221.25-8888
   type: http
-  server: 123.113.149.18
+  server: 123.112.221.25
+  port: 8888
+- name: 北京-HTTP-123.113.148.34-8888
+  type: http
+  server: 123.113.148.34
   port: 8888
 - name: 北京-HTTP-123.121.105.195-8888
   type: http
@@ -41,27 +49,61 @@ proxies:
   type: http
   server: 123.121.113.161
   port: 8888
-- name: 北京-HTTP-114.252.202.38-8888
+- name: 杭州-HTTP-114.55.168.172-8080
   type: http
-  server: 114.252.202.38
-  port: 8888
+  server: 114.55.168.172
+  port: 8080
+- name: Yuzhong-113.249.111.67-1080
+  type: socks5
+  server: 113.249.111.67
+  port: 1080
+  udp: false
+- name: 北京-39.106.165.196-1080
+  type: socks5
+  server: 39.106.165.196
+  port: 1080
+  udp: false
 - name: 北京-HTTP-123.57.213.24-3539
   type: http
   server: 123.57.213.24
   port: 3539
+- name: 北京-HTTP-39.106.165.196-8080
+  type: http
+  server: 39.106.165.196
+  port: 8080
+- name: 上海-HTTP-47.103.30.64-8080
+  type: http
+  server: 47.103.30.64
+  port: 8080
+- name: 深圳-HTTP-47.107.107.24-80
+  type: http
+  server: 47.107.107.24
+  port: 80
+- name: 广州-HTTP-8.138.217.152-21001
+  type: http
+  server: 8.138.217.152
+  port: 21001
 proxy-groups:
 - name: 国内节点-手动选择
   type: select
   proxies:
-  - 北京-HTTP-101.251.204.174-8080
-  - 北京-HTTP-111.201.120.53-8888
+  - 北京-HTTP-111.192.53.180-8888
   - 北京-HTTP-111.201.124.153-8888
-  - 北京-HTTP-114.249.220.9-8888
-  - 北京-HTTP-114.249.230.222-8888
-  - 北京-HTTP-123.113.149.18-8888
+  - 北京-HTTP-101.251.204.174-8080
+  - 北京-HTTP-111.201.97.187-8888
+  - 上海-HTTP-106.14.104.209-8080
+  - 北京-HTTP-114.249.226.144-8888
+  - 北京-HTTP-123.112.221.25-8888
+  - 北京-HTTP-123.113.148.34-8888
   - 北京-HTTP-123.121.105.195-8888
   - 北京-HTTP-123.121.113.161-8888
-  - 北京-HTTP-114.252.202.38-8888
+  - 杭州-HTTP-114.55.168.172-8080
+  - Yuzhong-113.249.111.67-1080
+  - 北京-39.106.165.196-1080
   - 北京-HTTP-123.57.213.24-3539
+  - 北京-HTTP-39.106.165.196-8080
+  - 上海-HTTP-47.103.30.64-8080
+  - 深圳-HTTP-47.107.107.24-80
+  - 广州-HTTP-8.138.217.152-21001
 rules:
 - MATCH,国内节点-手动选择
