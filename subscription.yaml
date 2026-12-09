@@ -9,25 +9,25 @@ allow-lan: false
 mode: global
 log-level: warning
 proxies:
-- name: 北京-HTTP-111.192.48.59-8888
+- name: 北京-HTTP-111.192.212.105-8888
   type: http
-  server: 111.192.48.59
+  server: 111.192.212.105
   port: 8888
-- name: 北京-HTTP-101.251.204.174-8080
+- name: 北京-HTTP-111.192.28.178-8888
   type: http
-  server: 101.251.204.174
-  port: 8080
-- name: 北京-HTTP-114.249.211.7-8888
+  server: 111.192.28.178
+  port: 8888
+- name: 北京-HTTP-111.192.56.163-8888
   type: http
-  server: 114.249.211.7
+  server: 111.192.56.163
   port: 8888
 - name: 上海-HTTP-106.14.104.209-8080
   type: http
   server: 106.14.104.209
   port: 8080
-- name: 北京-HTTP-114.249.221.91-8888
+- name: 北京-HTTP-123.112.144.2-8888
   type: http
-  server: 114.249.221.91
+  server: 123.112.144.2
   port: 8888
 - name: 北京-HTTP-123.121.105.195-8888
   type: http
@@ -37,10 +37,6 @@ proxies:
   type: http
   server: 123.121.113.161
   port: 8888
-- name: 北京-HTTP-114.252.202.38-8888
-  type: http
-  server: 114.252.202.38
-  port: 8888
 - name: 杭州-HTTP-114.55.168.172-8080
   type: http
   server: 114.55.168.172
@@ -49,46 +45,28 @@ proxies:
   type: http
   server: 123.57.213.24
   port: 3539
-- name: Yuzhong-113.249.111.67-1080
-  type: socks5
-  server: 113.249.111.67
-  port: 1080
-  udp: false
-- name: 北京-39.106.165.196-1080
-  type: socks5
-  server: 39.106.165.196
-  port: 1080
-  udp: false
-- name: 北京-HTTP-39.106.165.196-8080
+- name: 杭州-HTTP-125.122.85.62-50000
   type: http
-  server: 39.106.165.196
-  port: 8080
+  server: 125.122.85.62
+  port: 50000
 - name: 上海-HTTP-47.103.30.64-8080
   type: http
   server: 47.103.30.64
   port: 8080
-- name: 深圳-HTTP-47.107.107.24-80
-  type: http
-  server: 47.107.107.24
-  port: 80
 proxy-groups:
 - name: 国内节点-手动选择
   type: select
   proxies:
-  - 北京-HTTP-111.192.48.59-8888
-  - 北京-HTTP-101.251.204.174-8080
-  - 北京-HTTP-114.249.211.7-8888
+  - 北京-HTTP-111.192.212.105-8888
+  - 北京-HTTP-111.192.28.178-8888
+  - 北京-HTTP-111.192.56.163-8888
   - 上海-HTTP-106.14.104.209-8080
-  - 北京-HTTP-114.249.221.91-8888
+  - 北京-HTTP-123.112.144.2-8888
   - 北京-HTTP-123.121.105.195-8888
   - 北京-HTTP-123.121.113.161-8888
-  - 北京-HTTP-114.252.202.38-8888
   - 杭州-HTTP-114.55.168.172-8080
   - 北京-HTTP-123.57.213.24-3539
-  - Yuzhong-113.249.111.67-1080
-  - 北京-39.106.165.196-1080
-  - 北京-HTTP-39.106.165.196-8080
+  - 杭州-HTTP-125.122.85.62-50000
   - 上海-HTTP-47.103.30.64-8080
-  - 深圳-HTTP-47.107.107.24-80
 rules:
 - MATCH,国内节点-手动选择
