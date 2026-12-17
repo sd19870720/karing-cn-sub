@@ -9,26 +9,47 @@ allow-lan: false
 mode: global
 log-level: warning
 proxies:
-- name: 深圳-HTTP-183.240.196.54-18080
+- name: 上海-HTTP-101.132.61.121-8888
   type: http
-  server: 183.240.196.54
-  port: 18080
+  server: 101.132.61.121
+  port: 8888
 - name: 北京-HTTP-101.251.204.174-8080
   type: http
   server: 101.251.204.174
+  port: 8080
+- name: 上海-HTTP-106.14.104.209-8080
+  type: http
+  server: 106.14.104.209
+  port: 8080
+- name: 杭州-HTTP-114.55.168.172-8080
+  type: http
+  server: 114.55.168.172
   port: 8080
 - name: 北京-HTTP-123.57.213.24-3539
   type: http
   server: 123.57.213.24
   port: 3539
+- name: 北京-39.106.165.196-1080
+  type: socks5
+  server: 39.106.165.196
+  port: 1080
+  udp: false
+- name: 北京-HTTP-39.106.165.196-8080
+  type: http
+  server: 39.106.165.196
+  port: 8080
+- name: 上海-HTTP-47.103.30.64-8080
+  type: http
+  server: 47.103.30.64
+  port: 8080
 - name: 深圳-HTTP-47.107.107.24-80
   type: http
   server: 47.107.107.24
   port: 80
-- name: 广州-HTTP-8.134.115.60-21056
+- name: 北京-HTTP-47.95.193.186-8080
   type: http
-  server: 8.134.115.60
-  port: 21056
+  server: 47.95.193.186
+  port: 8080
 - name: 苏州-121.227.109.62-7890
   type: socks5
   server: 121.227.109.62
@@ -38,11 +59,16 @@ proxy-groups:
 - name: 国内节点-手动选择
   type: select
   proxies:
-  - 深圳-HTTP-183.240.196.54-18080
+  - 上海-HTTP-101.132.61.121-8888
   - 北京-HTTP-101.251.204.174-8080
+  - 上海-HTTP-106.14.104.209-8080
+  - 杭州-HTTP-114.55.168.172-8080
   - 北京-HTTP-123.57.213.24-3539
+  - 北京-39.106.165.196-1080
+  - 北京-HTTP-39.106.165.196-8080
+  - 上海-HTTP-47.103.30.64-8080
   - 深圳-HTTP-47.107.107.24-80
-  - 广州-HTTP-8.134.115.60-21056
+  - 北京-HTTP-47.95.193.186-8080
   - 苏州-121.227.109.62-7890
 rules:
 - MATCH,国内节点-手动选择
