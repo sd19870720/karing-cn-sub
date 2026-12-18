@@ -1,37 +1,39 @@
 {
-  "checked_at": "2026-12-18T17:42:14.663669+00:00",
+  "checked_at": "2026-12-18T21:56:32.034789+00:00",
   "state": "ok",
   "environment": "GitHub Actions runner",
   "candidates": 600,
-  "passed": 14,
+  "passed": 12,
   "failures": {
-    "timeout": 427,
-    "connection_failed": 141,
+    "curl_43": 1,
+    "timeout": 424,
+    "exit_unverified": 4,
+    "connection_failed": 139,
     "curl_56": 4,
-    "exit_unverified": 2,
-    "socks_failed": 7,
-    "non_cn_exit": 1,
-    "tls_failed": 3,
-    "curl_43": 1
+    "http_302": 1,
+    "tls_failed": 6,
+    "socks_failed": 8,
+    "non_cn_exit": 1
   },
   "iphone_and_douyin": "not_verified",
   "exit_check_services": [
     "https://myip.ipip.net/"
   ],
-  "candidates_available": 687,
+  "candidates_available": 684,
   "candidate_protocols": {
-    "http": 253,
-    "socks5": 347
+    "http": 250,
+    "socks5": 350
   },
-  "unique_exits": 13,
+  "unique_exits": 11,
   "protocols": {
-    "http": 11,
+    "http": 9,
     "socks5": 3
   },
   "areas": {
-    "北京": 7,
+    "佛山": 1,
+    "北京": 4,
     "上海": 2,
-    "武汉": 1,
+    "襄阳": 1,
     "杭州": 1,
     "深圳": 1,
     "广州": 1,
@@ -39,9 +41,9 @@
   },
   "serving_previous": false,
   "last_success": {
-    "checked_at": "2026-12-18T17:42:14.663669+00:00",
-    "expires_at": "2026-12-18T19:42:14.663669+00:00",
-    "nodes": 14
+    "checked_at": "2026-12-18T21:56:32.034789+00:00",
+    "expires_at": "2026-12-18T23:56:32.034789+00:00",
+    "nodes": 12
   },
   "subscription_available": true
 }
