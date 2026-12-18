@@ -9,10 +9,15 @@ allow-lan: false
 mode: global
 log-level: warning
 proxies:
-- name: 上海-HTTP-106.14.104.209-8080
+- name: 北京-HTTP-111.201.126.87-8888
   type: http
-  server: 106.14.104.209
-  port: 8080
+  server: 111.201.126.87
+  port: 8888
+- name: 苏州-221.225.48.104-8989
+  type: socks5
+  server: 221.225.48.104
+  port: 8989
+  udp: false
 - name: 北京-HTTP-123.57.213.24-3539
   type: http
   server: 123.57.213.24
@@ -30,7 +35,8 @@ proxy-groups:
 - name: 国内节点-手动选择
   type: select
   proxies:
-  - 上海-HTTP-106.14.104.209-8080
+  - 北京-HTTP-111.201.126.87-8888
+  - 苏州-221.225.48.104-8989
   - 北京-HTTP-123.57.213.24-3539
   - 深圳-HTTP-47.107.107.24-80
   - 苏州-121.227.109.62-7890
