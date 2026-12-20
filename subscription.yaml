@@ -13,15 +13,18 @@ proxies:
   type: http
   server: 111.201.122.100
   port: 8888
+- name: 北京-HTTP-114.244.213.240-8888
+  type: http
+  server: 114.244.213.240
+  port: 8888
 - name: 上海-HTTP-106.14.104.209-8080
   type: http
   server: 106.14.104.209
   port: 8080
-- name: 武汉-58.48.84.30-7302
-  type: socks5
-  server: 58.48.84.30
-  port: 7302
-  udp: false
+- name: 北京-HTTP-47.95.193.186-8080
+  type: http
+  server: 47.95.193.186
+  port: 8080
 - name: 杭州-HTTP-114.55.168.172-8080
   type: http
   server: 114.55.168.172
@@ -47,18 +50,29 @@ proxies:
   type: http
   server: 47.107.107.24
   port: 80
+- name: 佛山-HTTP-59.36.239.108-21133
+  type: http
+  server: 59.36.239.108
+  port: 21133
+- name: 广州-HTTP-8.138.217.152-21001
+  type: http
+  server: 8.138.217.152
+  port: 21001
 proxy-groups:
 - name: 国内节点-手动选择
   type: select
   proxies:
   - 北京-HTTP-111.201.122.100-8888
+  - 北京-HTTP-114.244.213.240-8888
   - 上海-HTTP-106.14.104.209-8080
-  - 武汉-58.48.84.30-7302
+  - 北京-HTTP-47.95.193.186-8080
   - 杭州-HTTP-114.55.168.172-8080
   - 北京-HTTP-123.57.213.24-3539
   - 北京-39.106.165.196-1080
   - 北京-HTTP-39.106.165.196-8080
   - 上海-HTTP-47.103.30.64-8080
   - 深圳-HTTP-47.107.107.24-80
+  - 佛山-HTTP-59.36.239.108-21133
+  - 广州-HTTP-8.138.217.152-21001
 rules:
 - MATCH,国内节点-手动选择
