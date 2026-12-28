@@ -9,9 +9,9 @@ allow-lan: false
 mode: global
 log-level: warning
 proxies:
-- name: 北京-HTTP-114.244.211.247-8888
+- name: 北京-HTTP-111.196.25.0-8888
   type: http
-  server: 114.244.211.247
+  server: 111.196.25.0
   port: 8888
 - name: 北京-HTTP-101.251.204.174-8080
   type: http
@@ -21,80 +21,37 @@ proxies:
   type: http
   server: 114.246.192.151
   port: 8888
-- name: 北京-HTTP-114.246.197.60-8888
+- name: 北京-HTTP-114.246.197.148-8888
   type: http
-  server: 114.246.197.60
+  server: 114.246.197.148
   port: 8888
-- name: 武汉-58.48.84.30-7302
-  type: socks5
-  server: 58.48.84.30
-  port: 7302
-  udp: false
-- name: 北京-HTTP-114.246.200.186-8888
+- name: 北京-HTTP-114.246.201.79-8888
   type: http
-  server: 114.246.200.186
+  server: 114.246.201.79
   port: 8888
-- name: 北京-HTTP-114.246.205.194-8888
+- name: 北京-HTTP-123.121.96.120-8888
   type: http
-  server: 114.246.205.194
+  server: 123.121.96.120
   port: 8888
-- name: 北京-HTTP-114.246.206.34-8888
-  type: http
-  server: 114.246.206.34
-  port: 8888
-- name: 北京-HTTP-123.112.246.65-9000
-  type: http
-  server: 123.112.246.65
-  port: 9000
-- name: 杭州-HTTP-114.55.168.172-8080
-  type: http
-  server: 114.55.168.172
-  port: 8080
-- name: 北京-HTTP-123.57.213.24-3539
-  type: http
-  server: 123.57.213.24
-  port: 3539
-- name: 北京-39.106.165.196-1080
-  type: socks5
-  server: 39.106.165.196
-  port: 1080
-  udp: false
 - name: 北京-HTTP-39.106.165.196-8080
   type: http
   server: 39.106.165.196
-  port: 8080
-- name: 上海-HTTP-47.103.30.64-8080
-  type: http
-  server: 47.103.30.64
   port: 8080
 - name: 深圳-HTTP-47.107.107.24-80
   type: http
   server: 47.107.107.24
   port: 80
-- name: 上海-117.185.82.54-8118
-  type: socks5
-  server: 117.185.82.54
-  port: 8118
-  udp: false
 proxy-groups:
 - name: 国内节点-手动选择
   type: select
   proxies:
-  - 北京-HTTP-114.244.211.247-8888
+  - 北京-HTTP-111.196.25.0-8888
   - 北京-HTTP-101.251.204.174-8080
   - 北京-HTTP-114.246.192.151-8888
-  - 北京-HTTP-114.246.197.60-8888
-  - 武汉-58.48.84.30-7302
-  - 北京-HTTP-114.246.200.186-8888
-  - 北京-HTTP-114.246.205.194-8888
-  - 北京-HTTP-114.246.206.34-8888
-  - 北京-HTTP-123.112.246.65-9000
-  - 杭州-HTTP-114.55.168.172-8080
-  - 北京-HTTP-123.57.213.24-3539
-  - 北京-39.106.165.196-1080
+  - 北京-HTTP-114.246.197.148-8888
+  - 北京-HTTP-114.246.201.79-8888
+  - 北京-HTTP-123.121.96.120-8888
   - 北京-HTTP-39.106.165.196-8080
-  - 上海-HTTP-47.103.30.64-8080
   - 深圳-HTTP-47.107.107.24-80
-  - 上海-117.185.82.54-8118
 rules:
 - MATCH,国内节点-手动选择
