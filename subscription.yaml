@@ -9,33 +9,13 @@ allow-lan: false
 mode: global
 log-level: warning
 proxies:
-- name: 北京-HTTP-111.196.25.0-8888
-  type: http
-  server: 111.196.25.0
-  port: 8888
 - name: 北京-HTTP-101.251.204.174-8080
   type: http
   server: 101.251.204.174
   port: 8080
-- name: 北京-HTTP-114.246.192.151-8888
+- name: 上海-HTTP-47.103.30.64-8080
   type: http
-  server: 114.246.192.151
-  port: 8888
-- name: 北京-HTTP-114.246.197.148-8888
-  type: http
-  server: 114.246.197.148
-  port: 8888
-- name: 北京-HTTP-114.246.201.79-8888
-  type: http
-  server: 114.246.201.79
-  port: 8888
-- name: 北京-HTTP-123.121.96.120-8888
-  type: http
-  server: 123.121.96.120
-  port: 8888
-- name: 北京-HTTP-39.106.165.196-8080
-  type: http
-  server: 39.106.165.196
+  server: 47.103.30.64
   port: 8080
 - name: 深圳-HTTP-47.107.107.24-80
   type: http
@@ -45,13 +25,8 @@ proxy-groups:
 - name: 国内节点-手动选择
   type: select
   proxies:
-  - 北京-HTTP-111.196.25.0-8888
   - 北京-HTTP-101.251.204.174-8080
-  - 北京-HTTP-114.246.192.151-8888
-  - 北京-HTTP-114.246.197.148-8888
-  - 北京-HTTP-114.246.201.79-8888
-  - 北京-HTTP-123.121.96.120-8888
-  - 北京-HTTP-39.106.165.196-8080
+  - 上海-HTTP-47.103.30.64-8080
   - 深圳-HTTP-47.107.107.24-80
 rules:
 - MATCH,国内节点-手动选择
