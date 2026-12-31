@@ -1,44 +1,40 @@
 {
-  "checked_at": "2026-12-31T02:39:14.369997+00:00",
+  "checked_at": "2026-12-31T10:48:29.807047+00:00",
   "state": "ok",
   "environment": "GitHub Actions runner",
   "candidates": 600,
-  "passed": 14,
+  "passed": 5,
   "failures": {
+    "certificate_failed": 1,
+    "timeout": 431,
     "curl_43": 1,
-    "timeout": 414,
-    "connection_failed": 154,
-    "curl_56": 6,
-    "exit_unverified": 1,
-    "socks_failed": 7,
-    "tls_failed": 3
+    "connection_failed": 150,
+    "curl_56": 5,
+    "socks_failed": 6,
+    "tls_failed": 1
   },
   "iphone_and_douyin": "not_verified",
   "exit_check_services": [
     "https://myip.ipip.net/"
   ],
-  "candidates_available": 709,
+  "candidates_available": 738,
   "candidate_protocols": {
-    "http": 242,
-    "socks5": 358
+    "http": 273,
+    "socks5": 327
   },
-  "unique_exits": 13,
+  "unique_exits": 5,
   "protocols": {
-    "http": 11,
-    "socks5": 3
+    "http": 5
   },
   "areas": {
-    "北京": 9,
-    "上海": 2,
-    "杭州": 1,
-    "苏州": 1,
+    "北京": 4,
     "深圳": 1
   },
   "serving_previous": false,
   "last_success": {
-    "checked_at": "2026-12-31T02:39:14.369997+00:00",
-    "expires_at": "2026-12-31T04:39:14.369997+00:00",
-    "nodes": 14
+    "checked_at": "2026-12-31T10:48:29.807047+00:00",
+    "expires_at": "2026-12-31T12:48:29.807047+00:00",
+    "nodes": 5
   },
   "subscription_available": true
 }
