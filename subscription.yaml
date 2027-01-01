@@ -9,13 +9,9 @@ allow-lan: false
 mode: global
 log-level: warning
 proxies:
-- name: 北京-HTTP-111.201.124.197-8888
+- name: 北京-HTTP-114.249.219.234-8888
   type: http
-  server: 111.201.124.197
-  port: 8888
-- name: 北京-HTTP-114.244.211.247-8888
-  type: http
-  server: 114.244.211.247
+  server: 114.249.219.234
   port: 8888
 - name: 上海-HTTP-106.14.104.209-8080
   type: http
@@ -25,6 +21,11 @@ proxies:
   type: http
   server: 123.121.73.146
   port: 8888
+- name: 苏州-221.225.48.72-8989
+  type: socks5
+  server: 221.225.48.72
+  port: 8989
+  udp: false
 - name: 杭州-HTTP-114.55.168.172-8080
   type: http
   server: 114.55.168.172
@@ -54,10 +55,10 @@ proxy-groups:
 - name: 国内节点-手动选择
   type: select
   proxies:
-  - 北京-HTTP-111.201.124.197-8888
-  - 北京-HTTP-114.244.211.247-8888
+  - 北京-HTTP-114.249.219.234-8888
   - 上海-HTTP-106.14.104.209-8080
   - 北京-HTTP-123.121.73.146-8888
+  - 苏州-221.225.48.72-8989
   - 杭州-HTTP-114.55.168.172-8080
   - 北京-HTTP-123.57.213.24-3539
   - 北京-39.106.165.196-1080
