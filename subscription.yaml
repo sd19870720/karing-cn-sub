@@ -47,10 +47,6 @@ proxies:
   type: http
   server: 47.107.107.24
   port: 80
-- name: 广州-HTTP-8.138.217.152-21001
-  type: http
-  server: 8.138.217.152
-  port: 21001
 proxy-groups:
 - name: 国内节点-手动选择
   type: select
@@ -64,6 +60,5 @@ proxy-groups:
   - 北京-HTTP-39.106.165.196-8080
   - 上海-HTTP-47.103.30.64-8080
   - 深圳-HTTP-47.107.107.24-80
-  - 广州-HTTP-8.138.217.152-21001
 rules:
 - MATCH,国内节点-手动选择
