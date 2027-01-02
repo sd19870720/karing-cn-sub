@@ -1,15 +1,16 @@
 {
-  "checked_at": "2027-01-01T22:43:28.575939+00:00",
+  "checked_at": "2027-01-02T03:27:12.469754+00:00",
   "state": "ok",
   "environment": "GitHub Actions runner",
   "candidates": 600,
-  "passed": 9,
+  "passed": 12,
   "failures": {
-    "connection_failed": 148,
-    "timeout": 425,
-    "curl_56": 7,
-    "socks_failed": 8,
-    "exit_unverified": 1,
+    "timeout": 424,
+    "connection_failed": 145,
+    "curl_56": 5,
+    "exit_unverified": 2,
+    "socks_failed": 9,
+    "certificate_failed": 1,
     "tls_failed": 2
   },
   "iphone_and_douyin": "not_verified",
@@ -18,26 +19,29 @@
   ],
   "candidates_available": 717,
   "candidate_protocols": {
-    "http": 249,
-    "socks5": 351
+    "http": 248,
+    "socks5": 352
   },
-  "unique_exits": 8,
+  "unique_exits": 11,
   "protocols": {
-    "socks5": 2,
+    "socks5": 5,
     "http": 7
   },
   "areas": {
+    "潍坊": 1,
     "中卫": 1,
+    "东营": 1,
     "北京": 4,
     "上海": 2,
+    "聊城": 1,
     "杭州": 1,
     "深圳": 1
   },
   "serving_previous": false,
   "last_success": {
-    "checked_at": "2027-01-01T22:43:28.575939+00:00",
-    "expires_at": "2027-01-02T00:43:28.575939+00:00",
-    "nodes": 9
+    "checked_at": "2027-01-02T03:27:12.469754+00:00",
+    "expires_at": "2027-01-02T05:27:12.469754+00:00",
+    "nodes": 12
   },
   "subscription_available": true
 }

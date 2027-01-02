@@ -9,19 +9,34 @@ allow-lan: false
 mode: global
 log-level: warning
 proxies:
+- name: 潍坊-113.219.237.113-21483
+  type: socks5
+  server: 113.219.237.113
+  port: 21483
+  udp: false
 - name: 中卫-36.103.198.235-7890
   type: socks5
   server: 36.103.198.235
   port: 7890
   udp: false
-- name: 北京-HTTP-101.251.204.174-8080
+- name: 东营-113.219.237.113-23538
+  type: socks5
+  server: 113.219.237.113
+  port: 23538
+  udp: false
+- name: 北京-HTTP-123.112.246.65-9000
   type: http
-  server: 101.251.204.174
-  port: 8080
+  server: 123.112.246.65
+  port: 9000
 - name: 上海-HTTP-106.14.104.209-8080
   type: http
   server: 106.14.104.209
   port: 8080
+- name: 聊城-113.219.237.113-25565
+  type: socks5
+  server: 113.219.237.113
+  port: 25565
+  udp: false
 - name: 杭州-HTTP-114.55.168.172-8080
   type: http
   server: 114.55.168.172
@@ -30,15 +45,15 @@ proxies:
   type: http
   server: 123.57.213.24
   port: 3539
+- name: 北京-HTTP-39.106.165.196-8080
+  type: http
+  server: 39.106.165.196
+  port: 8080
 - name: 北京-39.106.165.196-1080
   type: socks5
   server: 39.106.165.196
   port: 1080
   udp: false
-- name: 北京-HTTP-39.106.165.196-8080
-  type: http
-  server: 39.106.165.196
-  port: 8080
 - name: 上海-HTTP-47.103.30.64-8080
   type: http
   server: 47.103.30.64
@@ -51,13 +66,16 @@ proxy-groups:
 - name: 国内节点-手动选择
   type: select
   proxies:
+  - 潍坊-113.219.237.113-21483
   - 中卫-36.103.198.235-7890
-  - 北京-HTTP-101.251.204.174-8080
+  - 东营-113.219.237.113-23538
+  - 北京-HTTP-123.112.246.65-9000
   - 上海-HTTP-106.14.104.209-8080
+  - 聊城-113.219.237.113-25565
   - 杭州-HTTP-114.55.168.172-8080
   - 北京-HTTP-123.57.213.24-3539
-  - 北京-39.106.165.196-1080
   - 北京-HTTP-39.106.165.196-8080
+  - 北京-39.106.165.196-1080
   - 上海-HTTP-47.103.30.64-8080
   - 深圳-HTTP-47.107.107.24-80
 rules:
